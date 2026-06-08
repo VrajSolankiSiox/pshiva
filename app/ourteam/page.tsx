@@ -2,9 +2,9 @@
 import React, { useState } from "react";
 
 export default function page() {
-  const [openId, setOpenId] = useState(1);
+  const [openId, setOpenId] = useState<number | null>(1);
 
-  const toggleAccordion = (id) => {
+  const toggleAccordion = (id: number) => {
     setOpenId(openId === id ? null : id);
   };
 
